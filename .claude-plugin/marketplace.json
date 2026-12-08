@@ -1,0 +1,14 @@
+{
+  "name": "json-to-prql",
+  "owner": { "name": "json-to-prql", "url": "https://github.com/json-to-prql" },
+  "metadata": {
+    "description": "Agent skills for json-to-prql"
+  },
+  "plugins": [
+    {
+      "name": "json-to-prql",
+      "source": "./",
+      "description": "Skills to integrate json-to-prql: the JSON query document format, building documents in a front end, and receiving them safely in a back end."
+    }
+  ]
+}

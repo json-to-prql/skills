@@ -1,0 +1,3 @@
+interface:
+  display_name: "json-to-prql"
+  short_description: "The json-to-prql document format"

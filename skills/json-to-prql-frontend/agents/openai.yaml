@@ -1,0 +1,3 @@
+interface:
+  display_name: "json-to-prql front end"
+  short_description: "Build JSON query documents from UI state"
