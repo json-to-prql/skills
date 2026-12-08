@@ -1,0 +1,19 @@
+{
+  "name": "json-to-prql-skills",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Agent skills for json-to-prql",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@json-to-prql/core": "0.1.2",
+    "prqlc": "0.13.14",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "json-to-prql",
+  "description": "Skills to integrate json-to-prql: the JSON query document format, building documents in a front end, and receiving them safely in a back end.",
+  "version": "0.1.0",
+  "author": { "name": "json-to-prql", "url": "https://github.com/json-to-prql" },
+  "homepage": "https://github.com/json-to-prql/skills",
+  "repository": "https://github.com/json-to-prql/skills",
+  "license": "MIT",
+  "keywords": ["prql", "sql", "query-builder", "json"],
+  "skills": [
+    "./skills/json-to-prql",
+    "./skills/json-to-prql-backend",
+    "./skills/json-to-prql-frontend"
+  ]
+}
