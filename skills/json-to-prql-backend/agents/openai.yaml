@@ -1,0 +1,3 @@
+interface:
+  display_name: "json-to-prql back end"
+  short_description: "Receive JSON query documents and run them safely"
